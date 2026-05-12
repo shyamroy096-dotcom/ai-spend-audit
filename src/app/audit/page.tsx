@@ -1,28 +1,22 @@
-import Link from "next/link";
-
-export default function Home() {
+export default function HomePage() {
   return (
-    <main className="min-h-screen bg-black text-white flex items-center justify-center px-6">
+    <main className="min-h-screen bg-[#020617] text-white flex items-center justify-center px-6">
       <div className="text-center max-w-3xl">
         
-        {/* LOGO */}
-        <h1 className="text-6xl font-bold text-green-400 mb-6">
+        <h1 className="text-7xl font-bold text-emerald-400 mb-6">
           SpendWise
         </h1>
 
-        {/* SUBTITLE */}
-        <p className="text-white/70 text-2xl mb-12">
-          Find out if you're overpaying for AI tools.
-          Free audit in 2 minutes.
+        <p className="text-2xl text-white/70 mb-12">
+          Find out if you're overpaying for AI tools. Free audit in 2 minutes.
         </p>
 
-        {/* BUTTON */}
-        <Link
+        <a
           href="/audit"
-          className="bg-green-400 hover:bg-green-500 text-black font-bold px-8 py-4 rounded-2xl inline-block transition"
+          className="inline-block bg-emerald-400 hover:bg-emerald-500 transition text-black font-bold text-2xl px-10 py-5 rounded-2xl"
         >
           Start My Audit →
-        </Link>
+        </a>
 
       </div>
     </main>
